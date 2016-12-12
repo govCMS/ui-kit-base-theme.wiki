@@ -75,6 +75,7 @@
     - embedded feeds
     - share icons
 
+### Non-priorities
 
 * Buttons
     - size and colour variations, buttons for operations like save, delete cancel etc.
