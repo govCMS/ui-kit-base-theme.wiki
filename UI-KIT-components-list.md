@@ -7,7 +7,7 @@
     - skip to navigation
 * [Accordions](https://github.com/govCMS/ui-kit-base-theme/issues/1)
 * [Alerts/message boxes](https://github.com/govCMS/ui-kit-base-theme/issues/2)
-* Buttons (basic button styles)
+* [Buttons](https://github.com/govCMS/ui-kit-base-theme/issues/3)
 * Forms
     - input styles
     - help text/field descriptions
