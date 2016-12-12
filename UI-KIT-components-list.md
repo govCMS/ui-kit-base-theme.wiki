@@ -5,12 +5,8 @@
 	- helper classes (block and text)
     - skip to content
     - skip to navigation
-* Accordions
-* Alerts/message boxes (**Where is the style for the messages?**)
-    - info
-    - warning
-    - error
-    - warning
+* [Accordions](https://github.com/govCMS/ui-kit-base-theme/issues/1)
+* [Alerts/message boxes](https://github.com/govCMS/ui-kit-base-theme/issues/2)
 * Buttons (basic button styles)
 * Forms
     - input styles
