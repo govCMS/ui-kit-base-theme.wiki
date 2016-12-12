@@ -1,5 +1,5 @@
 
-# UI Kit components ready for implementation in Drupal
+## Core components ready for implementation in Drupal
 
 * Accessibility
 	- helper classes (block and text)
@@ -47,7 +47,7 @@
     - tooltips
     - font stack
 
-# Components that require community discussion
+## Components that require community discussion
 
 * Buttons
     - sizes
