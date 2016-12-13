@@ -11,7 +11,7 @@
 * [Forms](https://github.com/govCMS/ui-kit-base-theme/issues/7)
     - input styles
     - help text/field descriptions
-* Grid
+* [Grid](https://github.com/govCMS/ui-kit-base-theme/issues/8)
     - breakpoints
     - viewports
     - mobile first
