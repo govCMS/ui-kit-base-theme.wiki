@@ -15,7 +15,7 @@
     - breakpoints
     - viewports
     - mobile first
-* Link styles
+* [Link styles](https://github.com/govCMS/ui-kit-base-theme/issues/11)
     - internal
     - external
     - states (active, focus, hover, visited)
