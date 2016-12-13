@@ -5,7 +5,7 @@
 	- helper classes (block and text)
     - skip to content
     - skip to navigation
-* [Accordions](https://github.com/govCMS/ui-kit-base-theme/issues/1)
+* ~~[Accordions](https://github.com/govCMS/ui-kit-base-theme/issues/1)~~
 * [Alerts/message boxes](https://github.com/govCMS/ui-kit-base-theme/issues/2)
 * [Buttons](https://github.com/govCMS/ui-kit-base-theme/issues/3)
 * Forms
