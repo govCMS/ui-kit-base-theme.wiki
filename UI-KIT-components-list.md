@@ -19,7 +19,7 @@
     - internal
     - external
     - states (active, focus, hover, visited)
-* List styles
+* [List styles](https://github.com/govCMS/ui-kit-base-theme/issues/13)
     - ordered
     - unordered
     - horizontal style
