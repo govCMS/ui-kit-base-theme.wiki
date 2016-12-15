@@ -26,7 +26,7 @@
     - vertical style
     - small list style
     - highlighted words style
-* Navigation
+* [Navigation](https://github.com/govCMS/ui-kit-base-theme/issues/19)
     - breadcrumbs
     - global menu
     - site menu
