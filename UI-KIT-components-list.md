@@ -32,7 +32,7 @@
     - site menu
     - local menu
     - tabs (Drupal local tasks)
-* Tables
+* [Tables](https://github.com/govCMS/ui-kit-base-theme/issues/25)
     - responsive
     - types
     - data
